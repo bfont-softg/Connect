@@ -1,0 +1,77 @@
+name: connect
+description: "Connect - A global social connection ecosystem"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Icons
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  
+  # Dependency Injection
+  get_it: ^8.0.3
+  
+  # Navigation
+  go_router: ^14.8.1
+  
+  # Supabase (Backend)
+  supabase_flutter: ^2.8.1
+  
+  # Firebase (Push Notifications)
+  firebase_core: ^3.13.0
+  firebase_messaging: ^15.2.5
+  flutter_local_notifications: ^18.0.1
+  
+  # Audio Recording
+  record: ^5.1.2
+  audioplayers: ^6.1.0
+  
+  # HTTP Client
+  http: ^1.2.2
+  
+  # UUID Generation
+  uuid: ^4.5.1
+  
+  # Date/Time
+  intl: ^0.19.0
+  
+  # Image Picker
+  image_picker: ^1.1.2
+  
+  # Permissions
+  permission_handler: ^11.3.1
+  
+  # Google Fonts (Fallback for custom fonts)
+  google_fonts: ^6.2.1
+  
+  # Shared Preferences (Local Storage)
+  shared_preferences: ^2.3.4
+  
+  # URL Launcher
+  url_launcher: ^6.3.1
+  
+  # Package Info
+  package_info_plus: ^8.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
